@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A reporting and writing coach for student journalists.">
+  <title>Writer's Room | Her Campus</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="wordmark" href="#" aria-label="Writer's Room home">
+      <span class="brand-mark">HC</span>
+      <span>HER CAMPUS <i>WRITER'S ROOM</i></span>
+    </a>
+    <span class="topbar-note">A space to report deeper and write stronger.</span>
+  </header>
+
+  <main class="page-shell">
+    <section class="intro">
+      <p class="eyebrow">YOUR EDITORIAL SIDEKICK</p>
+      <h1>Every great story<br><em>starts with a question.</em></h1>
+      <p class="intro-copy">Bring your draft. Leave with a clearer sense of what to ask, where to dig and how to make your story stronger.</p>
+    </section>
+
+    <section class="workspace" aria-label="Draft feedback workspace">
+      <div class="editor-panel">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">01 / YOUR STORY</p>
+            <h2>Let's look at your draft.</h2>
+          </div>
+          <span class="draft-label">PRIVATE WORKSPACE</span>
+        </div>
+
+        <label for="story-title">Working headline <span>(optional)</span></label>
+        <input id="story-title" type="text" placeholder="What's your story about?">
+
+        <div class="label-row">
+          <label for="draft-phase">Which draft are you working on?</label>
+          <span class="phase-hint" id="phase-hint">Big-picture reporting feedback</span>
+        </div>
+        <select id="draft-phase">
+          <option value="1">Phase 1 — Rough draft / reporting development</option>
+          <option value="2">Phase 2 — Second draft / structure and detail</option>
+          <option value="3">Phase 3 — Final draft / polish and accuracy</option>
+        </select>
+
+        <label for="draft-text">Paste your draft</label>
+        <textarea id="draft-text" placeholder="Paste your article draft here...
+
+You don't need a perfect draft. This is a place to work through what's missing and figure out what to do next."></textarea>
+        <div class="editor-footer">
+          <span id="word-count">0 words</span>
+          <button id="clear-button" class="text-button" type="button">Clear draft</button>
+        </div>
+        <button id="review-button" class="primary-button" type="button">
+          <span>Get editorial feedback</span><span aria-hidden="true">↗</span>
+        </button>
+        <p class="privacy-note">Demo mode: your draft stays in this browser session. Avoid entering confidential source information.</p>
+      </div>
+
+      <aside class="guidance-panel">
+        <p class="eyebrow">THE WRITER'S ROOM APPROACH</p>
+        <h3>Not a shortcut.<br><em>A starting point.</em></h3>
+        <p class="guidance-copy">Good editing doesn't just fix sentences. It helps journalists recognize what they still need to report.</p>
+        <div class="principle">
+          <span class="principle-number">01</span>
+          <div><strong>Stay curious</strong><p>Ask what the story hasn't explored yet.</p></div>
+        </div>
+        <div class="principle">
+          <span class="principle-number">02</span>
+          <div><strong>Seek perspective</strong><p>Consider whose experiences or expertise are missing.</p></div>
+        </div>
+        <div class="principle">
+          <span class="principle-number">03</span>
+          <div><strong>Keep ownership</strong><p>You make the reporting decisions. The tool helps you think them through.</p></div>
+        </div>
+        <div class="phase-note">
+          <span class="sparkle">✳</span>
+          <p><strong>Remember:</strong> AI feedback is a supplement to reporting, fact-checking and your editor's guidance — not a substitute for them.</p>
+        </div>
+      </aside>
+    </section>
+
+    <section id="feedback-section" class="feedback-section" aria-live="polite" hidden>
+      <div class="feedback-header">
+        <div>
+          <p class="eyebrow">02 / YOUR EDITORIAL NOTES</p>
+          <h2>Here's where to dig deeper.</h2>
+          <p id="feedback-summary" class="feedback-summary"></p>
+        </div>
+        <span class="demo-tag">DEMO FEEDBACK</span>
+      </div>
+      <div id="feedback-grid" class="feedback-grid"></div>
+      <div class="next-step">
+        <div>
+          <p class="eyebrow">YOUR NEXT MOVE</p>
+          <h3>Take these questions back to your draft.</h3>
+          <p>Use the prompts to guide your next round of reporting. You don't need to address every suggestion — focus on what serves your story.</p>
+        </div>
+        <button id="back-button" class="secondary-button" type="button">Back to my draft</button>
+      </div>
+    </section>
+
+    <footer>
+      <span>HER CAMPUS · WRITER'S ROOM</span>
+      <span>Built to help student journalists grow.</span>
+    </footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
